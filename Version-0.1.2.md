@@ -64,15 +64,15 @@ BenchmarkTools.Trial: 10000 samples with 1 evaluation.
 ```
 
 ```julia
-@benchmark repulsion(basis, mol)
-BenchmarkTools.Trial: 31 samples with 1 evaluation.
- Range (min … max):  158.202 ms … 177.439 ms  ┊ GC (min … max): 0.00% … 8.32%
- Time  (median):     161.730 ms               ┊ GC (median):    1.60%
- Time  (mean ± σ):   162.178 ms ±   3.636 ms  ┊ GC (mean ± σ):  1.51% ± 1.88%
+julia> @benchmark repulsion(basis, mol)
+BenchmarkTools.Trial: 41 samples with 1 evaluation.
+ Range (min … max):  122.392 ms … 135.635 ms  ┊ GC (min … max): 0.00% … 9.72%
+ Time  (median):     124.144 ms               ┊ GC (median):    0.99%
+ Time  (mean ± σ):   124.632 ms ±   2.435 ms  ┊ GC (mean ± σ):  1.13% ± 1.78%
 
-            ▁█▃
-  ▄▆▄▄▁▁▁▇▄▄███▁▁▁▁▄▁▁▁▁▁▁▁▁▁▁▄▁▁▁▁▁▁▁▁▁▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄ ▁
-  158 ms           Histogram: frequency by time          177 ms <
+         ▂█
+  ▅▇▃▁▁▁███▇▁▃▁▁▁▅▃▁▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁▁▁▃ ▁
+  122 ms           Histogram: frequency by time          136 ms <
 
  Memory estimate: 52.20 MiB, allocs estimate: 334718.
 ```
