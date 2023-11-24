@@ -45,3 +45,19 @@ BenchmarkTools.Trial: 10000 samples with 8 evaluations.
 
  Memory estimate: 2.91 KiB, allocs estimate: 37.
 ```
+
+### For HF:
+
+```julia
+julia> @benchmark attraction(basis, mol)
+BenchmarkTools.Trial: 10000 samples with 1 evaluation.
+ Range (min … max):  253.834 μs …  14.709 ms  ┊ GC (min … max): 0.00% … 97.89%
+ Time  (median):     264.417 μs               ┊ GC (median):    0.00%
+ Time  (mean ± σ):   270.959 μs ± 200.353 μs  ┊ GC (mean ± σ):  1.62% ±  2.47%
+
+   ▇   ▁█▃▁
+  ▅█▆▅▆████▇▇▆▅▅▄▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂ ▃
+  254 μs           Histogram: frequency by time          348 μs <
+
+ Memory estimate: 99.59 KiB, allocs estimate: 869.
+```
