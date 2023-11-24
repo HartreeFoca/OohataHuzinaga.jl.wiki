@@ -60,4 +60,19 @@ BenchmarkTools.Trial: 10000 samples with 1 evaluation.
   254 μs           Histogram: frequency by time          348 μs <
 
  Memory estimate: 99.59 KiB, allocs estimate: 869.
+
+```
+
+```julia
+@benchmark repulsion(basis, mol)
+BenchmarkTools.Trial: 31 samples with 1 evaluation.
+ Range (min … max):  158.202 ms … 177.439 ms  ┊ GC (min … max): 0.00% … 8.32%
+ Time  (median):     161.730 ms               ┊ GC (median):    1.60%
+ Time  (mean ± σ):   162.178 ms ±   3.636 ms  ┊ GC (mean ± σ):  1.51% ± 1.88%
+
+            ▁█▃
+  ▄▆▄▄▁▁▁▇▄▄███▁▁▁▁▄▁▁▁▁▁▁▁▁▁▁▄▁▁▁▁▁▁▁▁▁▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄ ▁
+  158 ms           Histogram: frequency by time          177 ms <
+
+ Memory estimate: 52.20 MiB, allocs estimate: 334718.
 ```
