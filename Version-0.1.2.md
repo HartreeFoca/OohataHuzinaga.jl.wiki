@@ -17,7 +17,7 @@ BenchmarkTools.Trial: 10000 samples with 1 evaluation.
 
  Memory estimate: 23.22 KiB, allocs estimate: 1337.
 ```
-```Julia
+```julia
 BenchmarkTools.Trial: 10000 samples with 8 evaluations.
  Range (min … max):  3.599 μs …  17.026 μs  ┊ GC (min … max): 0.00% … 0.00%
  Time  (median):     4.021 μs               ┊ GC (median):    0.00%
@@ -26,6 +26,22 @@ BenchmarkTools.Trial: 10000 samples with 8 evaluations.
        ▁▃▂▁▄▅▄▅▅▆▆▃▅▆▇▇█▇▇▆ ▄▂▁▁
   ▁▂▂▅▆██████████████████████████▇▆▆▇▆▆▆▅▅▅▄▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁ ▅
   3.6 μs          Histogram: frequency by time        4.79 μs <
+
+ Memory estimate: 2.91 KiB, allocs estimate: 37.
+```
+
+Now using ```CartesianIndices```:
+
+```julia
+julia> @benchmark overlap(basis)
+BenchmarkTools.Trial: 10000 samples with 8 evaluations.
+ Range (min … max):  3.229 μs …  1.822 ms  ┊ GC (min … max): 0.00% … 99.57%
+ Time  (median):     3.412 μs              ┊ GC (median):    0.00%
+ Time  (mean ± σ):   3.663 μs ± 18.186 μs  ┊ GC (mean ± σ):  4.95% ±  1.00%
+
+    ▁▆█▃             ▁
+  ▂▄████▆██▇▇█▆▆▄▃▃▄▆██▅▄▄▃▄▄▃▃▃▃▂▂▂▃▂▂▂▂▂▂▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁ ▃
+  3.23 μs        Histogram: frequency by time        4.14 μs <
 
  Memory estimate: 2.91 KiB, allocs estimate: 37.
 ```
