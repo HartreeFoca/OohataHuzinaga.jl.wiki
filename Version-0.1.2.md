@@ -17,3 +17,15 @@ BenchmarkTools.Trial: 10000 samples with 1 evaluation.
 
  Memory estimate: 23.22 KiB, allocs estimate: 1337.
 ```
+```Julia
+BenchmarkTools.Trial: 10000 samples with 8 evaluations.
+ Range (min … max):  3.599 μs …  17.026 μs  ┊ GC (min … max): 0.00% … 0.00%
+ Time  (median):     4.021 μs               ┊ GC (median):    0.00%
+ Time  (mean ± σ):   4.062 μs ± 422.517 ns  ┊ GC (mean ± σ):  0.00% ± 0.00%
+
+       ▁▃▂▁▄▅▄▅▅▆▆▃▅▆▇▇█▇▇▆ ▄▂▁▁
+  ▁▂▂▅▆██████████████████████████▇▆▆▇▆▆▆▅▅▅▄▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁ ▅
+  3.6 μs          Histogram: frequency by time        4.79 μs <
+
+ Memory estimate: 2.91 KiB, allocs estimate: 37.
+```
