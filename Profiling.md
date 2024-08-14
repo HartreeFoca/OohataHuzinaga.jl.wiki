@@ -12,3 +12,5 @@ open("/Users/leticiamadureira/OohataHuzinaga.jl/benchmarking/profile_08142024_10
            Profile.print(IOContext(s, :displaysize => (24, 500)))
        end
 ```
+
+<img width="797" alt="image" src="https://github.com/user-attachments/assets/e4500fc0-6bdb-4cc6-8806-81b459ee5fe3">
